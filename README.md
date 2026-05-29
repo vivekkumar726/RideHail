@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RideHail
 
 A modern ride-hailing platform built with MERN stack featuring real-time tracking.
@@ -80,3 +81,6 @@ npm run dev
 - POST `/rides/start-ride` - Start ride
 - POST `/rides/end-ride` - End ride
 - GET `/rides/get-fare` - Get fare
+=======
+# RideHail
+>>>>>>> 4a662c0ece3e3f087dc01c8e51940cf1cf69ee40
